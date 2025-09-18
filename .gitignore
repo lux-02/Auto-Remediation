@@ -1,1 +1,24 @@
+# dotenv
 .env
+.env.*
+*.env
+.env.local
+.env.development
+.env.staging
+.env.production
+
+# 스캐너 리포트/스크립트 산출물
+rotation-report.json
+rotation-report.md
+cleanup.sh
+gitleaks-report.json
+trufflehog-report.json
+
+# Python 일반
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.envrc
